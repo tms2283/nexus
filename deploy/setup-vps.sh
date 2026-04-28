@@ -9,10 +9,10 @@ set -e
 DOMAIN="nexus.ai"
 DB_NAME="nexus"
 DB_USER="nexus_user"
-DB_PASS="@103BoscobelRoad"
 APP_DIR="/var/www/nexus"
-JWT_SECRET="CHANGE_ME_generate_with_openssl_rand_hex_32"
-ENCRYPTION_KEY="CHANGE_ME_generate_with_openssl_rand_hex_32"
+DB_PASS="${DB_PASS:-$(openssl rand -base64 24 | tr -d '\n')}"
+JWT_SECRET="${JWT_SECRET:-$(openssl rand -hex 64)}"
+ENCRYPTION_KEY="${ENCRYPTION_KEY:-$(openssl rand -hex 32)}"
 
 echo ""
 echo "================================================"
