@@ -1,6 +1,20 @@
 # Nexus
 
-Nexus is a full-stack AI learning platform built with React, Vite, Express, tRPC, and MySQL via Drizzle ORM. It combines AI-assisted learning flows with persistent visitor profiles, account-based auth, flashcards, research tools, study tracking, and provider-configurable AI features.
+[![CI](https://github.com/tms2283/nexus/actions/workflows/ci.yml/badge.svg)](https://github.com/tms2283/nexus/actions/workflows/ci.yml)
+
+**A full-stack AI learning platform: personalized curricula, explanations at any depth, adaptive lessons, spaced-repetition flashcards and a research workspace, with an admin console for content and AI providers.**
+
+Built with React 19, Vite, Express, tRPC and MySQL (Drizzle ORM). Deployed on a Linux VPS behind Traefik with PM2, webhook-driven redeploys and scripted backups (see [`deploy/`](deploy/)).
+
+## What learners get
+
+- **AI curriculum builder:** describe a goal and get a generated, personalized learning path, with an optional Socratic mode.
+- **Depth Engine:** the same concept re-explained at Child, Student and Expert level, so you can move up or down in complexity.
+- **Adaptive lessons and AI-literacy course:** interactive lessons with per-lesson depth controls, an entrance quiz, and mastery tracking.
+- **Testing center and learner profile:** assessments that find gaps, plus a mastery dashboard, streaks, XP and a leaderboard.
+- **Flashcards, reading list, mind map and study buddy:** spaced practice and an AI study companion.
+- **Research workspace:** ask a question and build a live concept graph from a growing knowledge base.
+- **Admin console:** users, pages, concepts, audit log, and per-deployment AI provider settings (built-in Gemini, Gemini API, or Perplexity).
 
 ## Stack
 
@@ -103,7 +117,7 @@ scripts/
 - Email/password and Google sign-in both issue the same app JWT session format.
 - The server still accepts legacy OAuth-style session tokens so older sessions do not break immediately.
 
-More detail lives in [USER_AUTH_GUIDE.md](/L:/Website/MANUS2/USER_AUTH_GUIDE.md).
+More detail lives in [docs/USER_AUTH_GUIDE.md](docs/USER_AUTH_GUIDE.md).
 
 ## Notes
 

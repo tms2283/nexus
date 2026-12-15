@@ -164,3 +164,6 @@ CONNECT TO VPS DIRECTIONS.md
 live-google-login.*
 tmp-*.sql
 tmp-playwright-*.cjs
+
+# npm lockfile (pnpm is the package manager)
+package-lock.json
